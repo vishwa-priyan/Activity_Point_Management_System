@@ -1,0 +1,8 @@
+com\activitypoints\repository\UserRepository.class
+com\activitypoints\service\JwtService.class
+com\activitypoints\security\JwtAuthenticationFilter.class
+com\activitypoints\repository\ActivityRepository.class
+com\activitypoints\service\CustomUserDetailsService.class
+com\activitypoints\model\Activity$ActivityStatus.class
+com\activitypoints\model\Activity.class
+com\activitypoints\model\Student.class
